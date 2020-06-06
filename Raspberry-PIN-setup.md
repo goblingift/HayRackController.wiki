@@ -1,4 +1,5 @@
 On this page you can see the current pin setup for using the hayrackcontroller with a Raspberry PI 3 (B or B+).
+_This markdown table was created with https://www.tablesgenerator.com/markdown_tables_
 
 **This page could be outdated- always compare this table with the file in the git-repo (/raspberry_pins.md)**
 
